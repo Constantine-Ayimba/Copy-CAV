@@ -1,0 +1,13 @@
+#!/bin/bash
+sudo kill -9 $(ps -efa | grep "opp_run" | grep -v grep |awk '{print $2}')
+
+/bin/sudo /bin/kill -9 $(/bin/ps -efa | grep Carla | /bin/awk 'FNR==2{print $2}')
+
+cd ~
+. setHybridPath.sh
+cd /data/ayimba/carla_inet/carla_side
+export LC_NUMERIC=C
+
+/bin/bash ~ayimba/start_Server.sh
+sleep 3
+/bin/python ./test_run.py
