@@ -1,0 +1,7 @@
+<launch>
+  <!--<basedir path="simulations/platooner/" />-->
+	  <copy file="wTowNet.net.xml"/>
+	  <copy file="wTowNet.rou.xml"/>
+	  <copy file="gui-settings.xml"/>
+	  <copy file="wTowNet.sumo.cfg" type="config"/>  
+</launch>

@@ -1,0 +1,29 @@
+<routes>    
+    <vType id="vtypeauto" accel="2.5" decel="9.0" sigma="0.5" length="4" minGap="0" maxSpeed="1000" color="1,0,0" probability="1" speedFactor="2"
+        carFollowModel="CC" tauEngine="0.5" omegaN="0.2" xi="1" c1="0.5" lanesCount="4" ccAccel="1.5" ploegKp="0.2" ploegKd="0.7" ploegH="0.5" />
+        
+        <!--<vType id="car" accel="0.0" decel="9.0" sigma="0.5" length="4" minGap="0" maxSpeed="1000" guiShape="passenger" carFollowModel="CC" tauEngine="0.5" />-->
+  
+ <route id="0" edges="gneE4 gneE12 gneE13 gneE14 gneE15 gneE9 gneE19 gneE42"/>  
+  	<vehicle id="0" type="vtypeauto" route="0" depart="2" />
+<route id="1" edges="gneE8 gneE13 gneE14 gneE15"/>
+	<vehicle id="1" type="vtypeauto" route="1" depart="2" />
+<route id="2" edges="gneE10 gneE14 gneE15"/> 
+	<vehicle id="2" type="vtypeauto" route="2" depart="2" />
+<route id="3" edges="gneE11  gneE15"/> 
+	<vehicle id="3" type="vtypeauto" route="3" depart="2" />
+<!--
+</routes>
+	<vehicle id="4" type="vtypeauto" route="2" depart="8"/>
+	<vehicle id="5" type="vtypeauto" route="2" depart="10"/>
+	<vehicle id="6" type="vtypeauto" route="2" depart="12"/>
+ 	<vehicle id="7" type="vtypeauto" route="2" depart="14"/>
+	<vehicle id="8" type="vtypeauto" route="2" depart="16"/>
+	<vehicle id="9" type="vtypeauto" route="2" depart="18"/>
+	<vehicle id="10" type="vtypeauto" route="2" depart="20"/>
+	<vehicle id="11" type="vtypeauto" route="2" depart="22"/>
+	<vehicle id="12" type="vtypeauto" route="2" depart="24"/>
+	<vehicle id="13" type="vtypeauto" route="2" depart="26"/>
+	<vehicle id="14" type="vtypeauto" route="2" depart="28"/>
+	departSpeed="0"-->    
+ </routes>
